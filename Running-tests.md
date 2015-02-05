@@ -1,7 +1,8 @@
 ## Server
 
 The unit tests are located in `src/test/clojure`.
-The integration tests are ocated in `src/integration/clojure`.
+
+The integration tests are located in `src/integration/clojure`.
 
 To run them both, use:
 ```
