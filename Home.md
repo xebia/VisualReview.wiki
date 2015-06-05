@@ -1,2 +1,1 @@
-- [Building from source](Building from source)
-- [Running the tests](Running tests)
+- [Building and running from source](Building and running from source)
