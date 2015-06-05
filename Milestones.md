@@ -10,6 +10,7 @@ Here we list the planned features for every milestone. These lists are by no mea
 * Provide Jenkins plugin for build server integration
 
 ### v0.3 (future)
+* More integrations with other tools
 * Better diff analysis 
 ** configurable diff threshold
 ** Add dom element analysis?
