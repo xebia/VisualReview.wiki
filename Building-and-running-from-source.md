@@ -12,6 +12,6 @@ In order to run the server or to create an executable jar you'll need install [L
 * run back-end tests: ```lein test```
 * run back-end and front-end tests: ```lein test-all```
 
-To start the server from a clojure REPL, run the ```(com.xebia.visualreview.core/-main)``` form.
+To start the server from a Clojure REPL, run the ```(com.xebia.visualreview.core/-main)``` form.
 
 For development I highly recommend using [IntelliJ IDE](https://www.jetbrains.com/idea/) combined with the [Cursive plugin](https://cursiveclojure.com/).
