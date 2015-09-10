@@ -1,7 +1,7 @@
 To upgrade VisualReview, please follow these steps:
 
 1. Stop the currently running VisualReview server
-2. **Make a backup copy of the database file and the screenshots directory configured in config.edn.**
+2. **Make a backup copy of the database file and the screenshots directory configured in config.edn.** The default database file is `visualreview.db.mv.db`
 3. Extract the new VisualReview version to a new directory
 4. Copy the config.edn file to the new directory
 5. If the screenshots directory is inside the directory of the previous version, move it to the new version's directory
